@@ -16,7 +16,7 @@ export default function TransetuPrivacyPolicyPage() {
       <main className="flex-1">
         <div className="container mx-auto max-w-3xl px-6 py-16 md:py-24">
           <h1 className="text-3xl md:text-4xl font-black text-zinc-900">Privacy Policy</h1>
-          <p className="mt-2 text-sm text-zinc-500">Last updated: July 28, 2026</p>
+          <p className="mt-2 text-sm text-zinc-500">Last updated: December 3, 2026</p>
 
           <div className="mt-8 space-y-6 text-zinc-700 leading-relaxed">
             <p>
@@ -37,8 +37,41 @@ export default function TransetuPrivacyPolicyPage() {
                 data to process your business operations.
               </p>
               <p>
-                <strong>Device Information:</strong> We may collect device identifiers, operating system version,
-                and app version for troubleshooting, security, and improving the app experience.
+                <strong>Identity and KYC Details:</strong> To verify agents during onboarding, we collect Aadhaar
+                and PAN numbers, bank account details (account holder name, bank and branch, account number and
+                IFSC), and photos of the Aadhaar and PAN cards.
+              </p>
+              <p>
+                <strong>Customer and Vehicle Details:</strong>{" "}When an agent issues or replaces a FASTag, the app
+                collects the customer&apos;s name, mobile number, date of birth and PAN number, and the
+                vehicle&apos;s registration number, chassis and engine numbers, class, state of registration and
+                permit details. This is required by the FASTag issuer bank to issue the tag.
+              </p>
+              <p>
+                <strong>Photos:</strong> The app uses the camera, or photos the agent picks, only to capture
+                documents and vehicle photos (such as the registration certificate, the vehicle and the fixed tag)
+                for KYC and FASTag issuance. We do not access other photos on the device, and the app does not
+                record audio or video.
+              </p>
+              <p>
+                <strong>Device Information:</strong> We collect a device identifier, the device model, operating
+                system version and app version for login security, troubleshooting and improving the app.
+              </p>
+              <p>
+                <strong>Notifications:</strong> To send notifications about wallet, stock, activations and support
+                replies, we store a push notification token for each device you log in on, whether notifications
+                are allowed, and when you open or read a notification.
+              </p>
+              <p>
+                <strong>Support and Feedback:</strong> Messages and attachments you send in support tickets, and
+                feedback you submit in the app.
+              </p>
+              <p>
+                <strong>Fingerprint and Face Unlock:</strong> If you use fingerprint or face unlock, it is handled
+                entirely by your phone. We never receive or store your biometric data.
+              </p>
+              <p>
+                The app does not collect your location, contacts, call logs or messages.
               </p>
             </section>
 
@@ -60,7 +93,31 @@ export default function TransetuPrivacyPolicyPage() {
                 respond to valid legal requests, or with your team lead or manager within the Transetu agent network
                 for operational purposes.
               </p>
-              <p>We do not sell your personal data to third parties.</p>
+              <p>The service providers we use to run the app are:</p>
+              <ul className="list-disc pl-6 space-y-1">
+                <li>
+                  <strong>FASTag issuer bank</strong> (Bajaj Finance), which receives customer, vehicle and photo
+                  details to issue a FASTag and verifies vehicle details with the government vehicle registry.
+                </li>
+                <li>
+                  <strong>Payment gateway</strong> (SabPaisa), which processes wallet recharges and refunds.
+                </li>
+                <li>
+                  <strong>Cloud hosting and storage</strong> (Amazon Web Services), where our servers, database and
+                  uploaded photos and documents are kept.
+                </li>
+                <li>
+                  <strong>Push notification delivery</strong> (Google Firebase Cloud Messaging and Expo), which
+                  receive the push token and the notification content only to deliver notifications.
+                </li>
+                <li>
+                  <strong>SMS provider</strong>, which receives your mobile number to send one-time passwords.
+                </li>
+              </ul>
+              <p>
+                These providers use the data only to provide their service to us. We do not use your data for
+                advertising, and we do not sell your personal data to third parties.
+              </p>
             </section>
 
             <section>
@@ -77,7 +134,8 @@ export default function TransetuPrivacyPolicyPage() {
               <p>
                 We retain your account and transaction data for as long as your agent account is active and for any
                 additional period required by applicable laws and regulations. You may request deletion of your
-                account and associated data by contacting us.
+                account and associated data by contacting us. A device&apos;s push notification token is removed when
+                you log out of the app on that device.
               </p>
               <p>
                 See our{" "}
