@@ -16,7 +16,7 @@ export default function TransetuPrivacyPolicyPage() {
       <main className="flex-1">
         <div className="container mx-auto max-w-3xl px-6 py-16 md:py-24">
           <h1 className="text-3xl md:text-4xl font-black text-zinc-900">Privacy Policy</h1>
-          <p className="mt-2 text-sm text-zinc-500">Last updated: July 28, 2026</p>
+          <p className="mt-2 text-sm text-zinc-500">Last updated: December 3, 2026</p>
 
           <div className="mt-8 space-y-6 text-zinc-700 leading-relaxed">
             <p>
@@ -37,8 +37,35 @@ export default function TransetuPrivacyPolicyPage() {
                 data to process your business operations.
               </p>
               <p>
-                <strong>Device Information:</strong> We may collect device identifiers, operating system version,
-                and app version for troubleshooting, security, and improving the app experience.
+                <strong>Identity and Verification Details:</strong> To verify agents, we may collect
+                government-issued identity documents, tax identification details and bank account details, as
+                required by applicable regulations.
+              </p>
+              <p>
+                <strong>Customer and Vehicle Details:</strong> When an agent provides a service to a customer, the
+                app collects the customer and vehicle details required to complete that service, as required by our
+                banking partners and applicable regulations.
+              </p>
+              <p>
+                <strong>Photos and Documents:</strong> The app uses the camera, or photos you choose, only to
+                capture the documents and photos needed for verification and for completing services. We do not
+                access other photos on your device, and the app does not record audio or video.
+              </p>
+              <p>
+                <strong>Device and App Usage Information:</strong> We collect basic device and app information, and
+                how you interact with features such as notifications, to keep your account secure, deliver
+                notifications, fix problems and improve the app.
+              </p>
+              <p>
+                <strong>Support and Feedback:</strong> Messages, attachments and feedback you send to us through the
+                app.
+              </p>
+              <p>
+                <strong>Fingerprint and Face Unlock:</strong> If you use fingerprint or face unlock, it is handled
+                entirely by your device. We never receive or store your biometric data.
+              </p>
+              <p>
+                The app does not collect your location, contacts, call logs or messages.
               </p>
             </section>
 
@@ -60,7 +87,12 @@ export default function TransetuPrivacyPolicyPage() {
                 respond to valid legal requests, or with your team lead or manager within the Transetu agent network
                 for operational purposes.
               </p>
-              <p>We do not sell your personal data to third parties.</p>
+              <p>
+                We also use trusted service providers for banking and payments, cloud hosting and storage, push
+                notifications and SMS messages. They receive only the data they need to provide their service to us
+                and are required to protect it. We do not use your data for advertising, and we do not sell your
+                personal data to third parties.
+              </p>
             </section>
 
             <section>
@@ -77,7 +109,8 @@ export default function TransetuPrivacyPolicyPage() {
               <p>
                 We retain your account and transaction data for as long as your agent account is active and for any
                 additional period required by applicable laws and regulations. You may request deletion of your
-                account and associated data by contacting us.
+                account and associated data by contacting us. Notification details linked to a device are removed
+                when you log out of the app on that device.
               </p>
               <p>
                 See our{" "}
