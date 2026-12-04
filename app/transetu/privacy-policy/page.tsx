@@ -37,38 +37,32 @@ export default function TransetuPrivacyPolicyPage() {
                 data to process your business operations.
               </p>
               <p>
-                <strong>Identity and KYC Details:</strong> To verify agents during onboarding, we collect Aadhaar
-                and PAN numbers, bank account details (account holder name, bank and branch, account number and
-                IFSC), and photos of the Aadhaar and PAN cards.
+                <strong>Identity and Verification Details:</strong> To verify agents, we may collect
+                government-issued identity documents, tax identification details and bank account details, as
+                required by applicable regulations.
               </p>
               <p>
-                <strong>Customer and Vehicle Details:</strong>{" "}When an agent issues or replaces a FASTag, the app
-                collects the customer&apos;s name, mobile number, date of birth and PAN number, and the
-                vehicle&apos;s registration number, chassis and engine numbers, class, state of registration and
-                permit details. This is required by the FASTag issuer bank to issue the tag.
+                <strong>Customer and Vehicle Details:</strong> When an agent provides a service to a customer, the
+                app collects the customer and vehicle details required to complete that service, as required by our
+                banking partners and applicable regulations.
               </p>
               <p>
-                <strong>Photos:</strong> The app uses the camera, or photos the agent picks, only to capture
-                documents and vehicle photos (such as the registration certificate, the vehicle and the fixed tag)
-                for KYC and FASTag issuance. We do not access other photos on the device, and the app does not
-                record audio or video.
+                <strong>Photos and Documents:</strong> The app uses the camera, or photos you choose, only to
+                capture the documents and photos needed for verification and for completing services. We do not
+                access other photos on your device, and the app does not record audio or video.
               </p>
               <p>
-                <strong>Device Information:</strong> We collect a device identifier, the device model, operating
-                system version and app version for login security, troubleshooting and improving the app.
+                <strong>Device and App Usage Information:</strong> We collect basic device and app information, and
+                how you interact with features such as notifications, to keep your account secure, deliver
+                notifications, fix problems and improve the app.
               </p>
               <p>
-                <strong>Notifications:</strong> To send notifications about wallet, stock, activations and support
-                replies, we store a push notification token for each device you log in on, whether notifications
-                are allowed, and when you open or read a notification.
-              </p>
-              <p>
-                <strong>Support and Feedback:</strong> Messages and attachments you send in support tickets, and
-                feedback you submit in the app.
+                <strong>Support and Feedback:</strong> Messages, attachments and feedback you send to us through the
+                app.
               </p>
               <p>
                 <strong>Fingerprint and Face Unlock:</strong> If you use fingerprint or face unlock, it is handled
-                entirely by your phone. We never receive or store your biometric data.
+                entirely by your device. We never receive or store your biometric data.
               </p>
               <p>
                 The app does not collect your location, contacts, call logs or messages.
@@ -93,30 +87,11 @@ export default function TransetuPrivacyPolicyPage() {
                 respond to valid legal requests, or with your team lead or manager within the Transetu agent network
                 for operational purposes.
               </p>
-              <p>The service providers we use to run the app are:</p>
-              <ul className="list-disc pl-6 space-y-1">
-                <li>
-                  <strong>FASTag issuer bank</strong> (Bajaj Finance), which receives customer, vehicle and photo
-                  details to issue a FASTag and verifies vehicle details with the government vehicle registry.
-                </li>
-                <li>
-                  <strong>Payment gateway</strong> (SabPaisa), which processes wallet recharges and refunds.
-                </li>
-                <li>
-                  <strong>Cloud hosting and storage</strong> (Amazon Web Services), where our servers, database and
-                  uploaded photos and documents are kept.
-                </li>
-                <li>
-                  <strong>Push notification delivery</strong> (Google Firebase Cloud Messaging and Expo), which
-                  receive the push token and the notification content only to deliver notifications.
-                </li>
-                <li>
-                  <strong>SMS provider</strong>, which receives your mobile number to send one-time passwords.
-                </li>
-              </ul>
               <p>
-                These providers use the data only to provide their service to us. We do not use your data for
-                advertising, and we do not sell your personal data to third parties.
+                We also use trusted service providers for banking and payments, cloud hosting and storage, push
+                notifications and SMS messages. They receive only the data they need to provide their service to us
+                and are required to protect it. We do not use your data for advertising, and we do not sell your
+                personal data to third parties.
               </p>
             </section>
 
@@ -134,8 +109,8 @@ export default function TransetuPrivacyPolicyPage() {
               <p>
                 We retain your account and transaction data for as long as your agent account is active and for any
                 additional period required by applicable laws and regulations. You may request deletion of your
-                account and associated data by contacting us. A device&apos;s push notification token is removed when
-                you log out of the app on that device.
+                account and associated data by contacting us. Notification details linked to a device are removed
+                when you log out of the app on that device.
               </p>
               <p>
                 See our{" "}
